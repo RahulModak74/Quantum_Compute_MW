@@ -1,5 +1,12 @@
 # Quantum_Compute_MW
 
+## 📘 Books
+
+- [*Rediscovering General Relativity*](Rediscovering_General_Relativity_MW_Book.pdf): MW\* finds Einstein's gravity from four numbers measured in 1895. First a whole family of Einstein-like universes, then one survivor. Code: [REDISCOVER_GR_REGIME2](https://github.com/RahulModak74/REDISCOVER_GR_REGIME2)
+- [*MW\*: A New Mathematical Solver*](MW_Solver_Edition3.pdf): MW\* when the law is already known: batteries, radio, quantum systems and quantum gravity, on ordinary CPUs
+
+*\*MW = Modak–Walawalkar framework (Rahul Modak and Dr Rahul Walawalkar).*
+
 **A CPU-first quantum-computing toolkit built on the Modak-Walawalkar (MW) "Bloch manifold"
 idea, made rigorous, plus applied use cases: Kohn-Sham (DFT) eigenvalues, EUV lithography, 100-200-qubit
 quantum magnets, and horizon thermality from vacuum entanglement.**
